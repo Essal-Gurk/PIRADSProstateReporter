@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>org.prostatemrireporter.prototype</string>
+    <key>CFBundleName</key><string>ProstateMRIReporter</string>
+    <key>CFBundleExecutable</key><string>ProstateMRIReporter</string>
+    <key>CFBundlePackageType</key><string>BNDL</string>
+    <key>CFBundleShortVersionString</key><string>0.85.2</string>
+    <key>CFBundleVersion</key><string>852</string>
+    <key>NSPrincipalClass</key><string>ProstateMRIReporter.ProstateMRIReporter</string>
+    <key>IsiXPluginAPIVersion</key><integer>1</integer>
+    <key>IsiXPluginCapabilities</key>
+    <array>
+        <string>viewer.read</string>
+        <string>roi</string>
+        <string>database.read</string>
+        <string>database.write</string>
+        <string>report</string>
+    </array>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+</dict>
+</plist>

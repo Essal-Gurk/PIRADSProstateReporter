@@ -1,0 +1,35 @@
+.DS_Store
+._*
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Local SDKs, installers and release artifacts
+/Prebuilt/
+/dist/
+*.isixplugin/
+*.zip
+/IsiXPluginKit-SDK-*/
+
+# Optional artwork with separate redistribution requirements
+/Resources/PI-RADS-sector-reference.png
+/Resources/PI-RADS-sector-reference.svg
+/Resources/ScoreGuides/
+
+# Local data, exports and credentials
+*.dcm
+*.dicom
+*.DCM
+*.DICOM
+*.docx
+*.pdf
+*.sqlite*
+*.log
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
