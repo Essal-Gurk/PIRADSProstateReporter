@@ -57,3 +57,8 @@ Open the export section and choose a built-in layout, import a `.docx`, or selec
 `./test.sh` exercises localization, score and sector logic, project state, DOCX placeholder replacement, PDF pagination, and the key-image-to-ROI fallback with synthetic data. Viewer navigation and study-report linking require integration testing in IsiX.
 
 The plugin stores drafts locally per Study Instance UID. Exports can contain patient identifiers and image pixels. Keep studies, exported reports, screenshots, local databases and templates containing patient information out of Git and issue attachments.
+
+<img width="1500" height="986" alt="Bildschirmfoto 2026-12-01 um 14 11 07" src="https://github.com/user-attachments/assets/1bc5ade4-20f8-4c6c-97cf-c11f4e8e9624" />
+<img width="1497" height="984" alt="Bildschirmfoto 2026-12-01 um 14 11 23" src="https://github.com/user-attachments/assets/f8a3b029-e013-496f-93b6-7251da928fee" />
+<img width="1499" height="1074" alt="Bildschirmfoto 2026-12-01 um 14 11 45" src="https://github.com/user-attachments/assets/584b9116-7189-4297-8bd4-0369bba3a1bb" />
+<img width="1497" height="1072" alt="Bildschirmfoto 2026-12-01 um 14 12 07" src="https://github.com/user-attachments/assets/a44e6fdd-2392-435a-a777-a17b5499f119" />
